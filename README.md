@@ -1,6 +1,6 @@
 # mixtape
 
-A desktop music player for people who collect albums. It runs on Linux, Windows and macOS (Apple Silicon), uses Spotify for the catalog, and plays through Spotify Soloist.
+A music player for people who collect albums. It runs on Linux, Windows, macOS (Apple Silicon) and Android, uses Spotify for the catalog, and plays through Spotify Soloist.
 
 ![The listening room: a turntable playing Lost Weekend, with the album's songs beside it](docs/images/listening-room.png)
 
@@ -21,6 +21,7 @@ Get the installer for your system from the [latest release](../../releases/lates
 | Linux (any) | `.AppImage` |
 | Windows | `-setup.exe` |
 | macOS (Apple Silicon) | `.dmg` |
+| Android 8 or later (64-bit ARM) | `.apk` |
 
 ## What you need
 
@@ -36,6 +37,6 @@ Open an [issue](../../issues). A screenshot and your system (Linux distribution,
 
 ## Licence
 
-mixtape is free for personal and non-profit use, under the [PolyForm Noncommercial License 1.0.0](LICENSE). Selling it, or using it in a commercial product or service, isn't allowed.
+mixtape is free software under the [GNU General Public License 3.0](LICENSE), from version 0.3.0 on. Copyright 2026 Dimitrios Milonopoulos. Earlier versions are under the PolyForm Noncommercial License 1.0.0.
 
-The source isn't public yet. mixtape is built on open-source libraries; their licences come with every installer, in its `licenses` folder.
+Every release comes with its source: `mixtape_<version>_source.tar.gz`, and `mixtape_<version>_android-libraries-source.tar` for the Debian libraries inside the Android app. How mixtape runs Soloist on Android comes from [Square](https://github.com/Lelonio/Square). The licences of everything it's built on come with every installer, in its `licenses` folder.
